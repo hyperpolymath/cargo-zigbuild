@@ -45,7 +45,8 @@ workflows:
         - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
         - 'actions/upload-artifact@v7.0.1'
         - 'swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0'
-    '.github/workflows/secret-scanner.yml': []
+    '.github/workflows/secret-scanner.yml':
+        - 'metadatastician/standards@4c4951a37b35d1b85ef854371c53e33df302bca8'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
@@ -147,6 +148,13 @@ dependencies:
         commit: 'sha1-ebc0426251bc40c7cd31162802432c68818ab8f0'
         owner_id: 1016104
         repo_id: 276521268
+    'metadatastician/standards@4c4951a37b35d1b85ef854371c53e33df302bca8':
+        ref: '4c4951a37b35d1b85ef854371c53e33df302bca8'
+        commit: 'sha1-4c4951a37b35d1b85ef854371c53e33df302bca8'
+        owner_id: 297579217
+        repo_id: 1116521501
+        uses:
+            - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     'mlugg/setup-zig@v2.2.1':
         ref: 'v2.2.1'
         commit: 'sha1-d1434d08867e3ee9daa34448df10607b98908d29'
